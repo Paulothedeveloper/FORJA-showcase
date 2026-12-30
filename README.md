@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://paulothedeveloper.github.io/forja-app/"><img src="assets/banner-motion.gif" alt="FORJA: Efeitos e textos dentro do DaVinci" width="880" /></a>
+<a href="https://paulothedeveloper.github.io/FORJA-showcase/"><img src="assets/banner-motion.gif" alt="FORJA: Efeitos e textos dentro do DaVinci" width="880" /></a>
 
-**[Ver a vitrine animada](https://paulothedeveloper.github.io/forja-app/)**
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/FORJA-showcase/)**
 
 </div>
 
@@ -20,9 +20,9 @@
 
 **Efeitos, transições, textos animados, recorte sem fundo verde, overlays e filme dentro do DaVinci Resolve Studio. Tudo editável no Inspetor, em português e com pagamento único.**
 
-[![versão](https://img.shields.io/badge/vers%C3%A3o-4.8.0-E4FF30?style=for-the-badge&labelColor=362F4F)](https://github.com/Paulothedeveloper/forja-app/releases/latest)
+[![versão](https://img.shields.io/badge/vers%C3%A3o-4.8.0-E4FF30?style=for-the-badge&labelColor=362F4F)](https://github.com/Paulothedeveloper/FORJA-showcase/releases/latest)
 &nbsp;
-[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%2064--bit-5B23FF?style=for-the-badge&labelColor=362F4F)](https://github.com/Paulothedeveloper/forja-app/releases/latest)
+[![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%2064--bit-5B23FF?style=for-the-badge&labelColor=362F4F)](https://github.com/Paulothedeveloper/FORJA-showcase/releases/latest)
 &nbsp;
 [![DaVinci Resolve Studio](https://img.shields.io/badge/DaVinci%20Resolve-Studio%2021%2B-5B23FF?style=for-the-badge&labelColor=362F4F)](https://paulocodex.com/forja)
 &nbsp;
@@ -30,7 +30,7 @@
 
 [![Conhecer no site](https://img.shields.io/badge/Conhecer%20no%20site-paulocodex.com%2Fforja-5B23FF?style=for-the-badge&labelColor=362F4F)](https://paulocodex.com/forja)
 &nbsp;
-[![Baixar e testar prévias](https://img.shields.io/badge/Baixar%20v4.8.0-pr%C3%A9vias%20livres-E4FF30?style=for-the-badge&labelColor=362F4F)](https://github.com/Paulothedeveloper/forja-app/releases/latest)
+[![Baixar e testar prévias](https://img.shields.io/badge/Baixar%20v4.8.0-pr%C3%A9vias%20livres-E4FF30?style=for-the-badge&labelColor=362F4F)](https://github.com/Paulothedeveloper/FORJA-showcase/releases/latest)
 &nbsp;
 [![Me avise](https://img.shields.io/badge/Me%20avise-quando%20a%20venda%20abrir-5B23FF?style=for-the-badge&labelColor=362F4F)](mailto:contato@paulocodex.com?subject=Quero%20saber%20quando%20a%20FORJA%20abrir)
 
@@ -102,14 +102,14 @@ Sem mensalidade. Sem mandar vídeo para servidor. Seu clipe original na trilha V
 
 | Plataforma | Estado |
 |---|---|
-| **Windows 10 / 11 (64 bits)** | **Disponível (v4.8.0):** [baixar `FORJA-Setup.exe`](https://github.com/Paulothedeveloper/forja-app/releases/latest) |
+| **Windows 10 / 11 (64 bits)** | **Disponível (v4.8.0):** [baixar `FORJA-Setup.exe`](https://github.com/Paulothedeveloper/FORJA-showcase/releases/latest) |
 | **DaVinci Resolve Studio** | **Obrigatório:** versão paga **21 ou superior** (Workflow Integrations exigem Studio). |
 | **macOS** | Não disponível. |
 
 ### Passo a passo
 
 1. Feche o DaVinci Resolve.
-2. Baixe e execute [`FORJA-Setup.exe`](https://github.com/Paulothedeveloper/forja-app/releases/latest) (Python, motor e fontes livres já vão no pacote).
+2. Baixe e execute [`FORJA-Setup.exe`](https://github.com/Paulothedeveloper/FORJA-showcase/releases/latest) (Python, motor e fontes livres já vão no pacote).
 3. Abra o DaVinci Resolve e acesse **Área de Trabalho > Integrações de Fluxo de Trabalho > FORJA**.
 4. Cole no rodapé a chave recebida por e-mail e clique em **Ativar**.
 
@@ -139,7 +139,7 @@ Seus vídeos, áudios, projetos e pastas de overlays **não saem do seu computad
 - **Version 4.8.0:** 296 Fusion effect presets, 276 A+B transitions, 73 animated titles, person cutout & point tracking, local + CC0 overlays, and 8 DCTL film looks.
 - **Pricing (sales open soon):** R$ 147 one-time purchase (no subscription), valid on 2 machines, 7-day refund policy. Free to download and browse all previews before buying.
 - **Requirements:** Windows 10/11 64-bit and DaVinci Resolve **Studio** 21+ (macOS not supported).
-- **Links:** [Product page](https://paulocodex.com/forja) · [Latest installer (`v4.8.0`)](https://github.com/Paulothedeveloper/forja-app/releases/latest)
+- **Links:** [Product page](https://paulocodex.com/forja) · [Latest installer (`v4.8.0`)](https://github.com/Paulothedeveloper/FORJA-showcase/releases/latest)
 
 ## Sobre o desenvolvedor
 
@@ -163,7 +163,7 @@ Seus vídeos, áudios, projetos e pastas de overlays **não saem do seu computad
 
 <br /><br />
 
-[Página do FORJA](https://paulocodex.com/forja) &nbsp;·&nbsp; [Baixar v4.8.0](https://github.com/Paulothedeveloper/forja-app/releases/latest) &nbsp;·&nbsp; [Todos os projetos](https://paulocodex.com/projetos)
+[Página do FORJA](https://paulocodex.com/forja) &nbsp;·&nbsp; [Baixar v4.8.0](https://github.com/Paulothedeveloper/FORJA-showcase/releases/latest) &nbsp;·&nbsp; [Todos os projetos](https://paulocodex.com/projetos)
 
 contato@paulocodex.com &nbsp;·&nbsp; [paulocodex.com](https://paulocodex.com) &nbsp;·&nbsp; [Instagram](https://instagram.com/paulodev.codex) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/paulo-adriel/) &nbsp;·&nbsp; [github.com/Paulothedeveloper](https://github.com/Paulothedeveloper)
 
