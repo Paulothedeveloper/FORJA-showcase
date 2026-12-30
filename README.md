@@ -1,5 +1,13 @@
 <div align="center">
 
+<a href="https://paulothedeveloper.github.io/forja-app/"><img src="assets/banner-motion.gif" alt="FORJA: Efeitos e textos dentro do DaVinci" width="880" /></a>
+
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/forja-app/)**
+
+</div>
+
+<div align="center">
+
 <img src="assets/icone.png" alt="FORJA" width="96" />
 
 # FORJA
